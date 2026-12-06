@@ -1,6 +1,6 @@
 # Mohammad Amin Vahidkhoo
 
-![Front-End Developer · React, Next.js, and TypeScript](./assets/profile-banner.svg)
+![Front-End Developer · From wireframe to responsive web interface](./assets/responsive-profile-banner.svg)
 
 I'm a front-end developer with a background in computer engineering. I build responsive web interfaces with **React, Next.js, and TypeScript**, with a focus on product pages, content management, and dashboards.
 
